@@ -1,33 +1,5 @@
-# ----------------------------------------
-# 1. ARQUIVOS SENSÍVEIS (NÃO DEVEM SER COMPARTILHADOS)
-# ----------------------------------------
-
-# O arquivo .env contém seu EMAIL/SENHA do Garmin e credenciais do Postgres.
-.env
-
-# O arquivo de sessão do Garmin contém tokens de autenticação temporários.
-session.json
-
-
-# ----------------------------------------
-# 2. ARQUIVOS DE AMBIENTE VIRTUAL PYTHON
-# ----------------------------------------
-
-# Ignora a pasta do ambiente virtual (muito grande e recriável).
-# Isso cobre 'venv' (comum) e '.venv' (VS Code/Poetry).
-venv/
-.venv/
-
-
-# ----------------------------------------
-# 3. ARQUIVOS TEMPORÁRIOS E DE BYTECODE
-# ----------------------------------------
-
-# Ignora a pasta de cache do Python.
-__pycache__/
-
-# Ignora arquivos de bytecode compilado (.pyc).
-*.pyc
-
-# Ignora o cache do editor VS Code (se estiver usando).
-.vscode/
+pandas
+python-dotenv
+SQLAlchemy
+psycopg2-binary  # Driver para PostgreSQL
+garminconnect

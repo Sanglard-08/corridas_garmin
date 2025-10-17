@@ -1,0 +1,9 @@
+.env
+session.json
+*.ipynb
+*.db
+.DS_Store
+venv/
+.venv/
+__pycache__/
+garmin_activities.db
